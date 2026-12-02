@@ -8,11 +8,44 @@
 </head>
 
 <body>
-    <header>
-        <h1>Welcome to Three Star Media</h1>
-    </header>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
-    <button>Connect with us</button>
+   <header>
+        <!-- Navigation bar - logo, search bar, and navigation list are gonna show up here-->
+        <nav>
+            <div class="wrapper">
+                <!-- Logo image on the left side of the navigation bar -->
+                <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
+                
+                <!-- Navigation links in the middle of the navigation bar -->
+                <ul>
+                    <li><a href="#" class="current">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <!-- Search bar on the right of the navigation bar with the image of search icon -->
+                <form class="search-form">
+                    <input type="text" placeholder="Search" aria-label="Search">
+                    <button type="submit" aria-label="Submit search">
+                        <img src="images/search-icon.png" alt="Search Icon">
+                    </button>
+                </form>
+            </div>
+        </nav>
+       <!-- the image will sit on to class name "hero-banner", class name "wrapper" is for text and the semi-transparent background -->
+       <div class="hero-banner">
+            <div class="wrapper">
+                <h1>Welcome to Three Star Media</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam rerum voluptas nesciunt quam nostrum similique nihil laboriosam provident neque, recusandae voluptate temporibus! Animi accusamus id fuga voluptatibus facilis iusto consequuntur!</p>
+                <a href="#contact" class="btn-primary">
+                    Connect with us <i class="fa-solid fa-caret-right"></i>
+                </a>
+            </div>
+        </div>
+   </header>
+   
+
 
     <h2>About Us</h2>
     <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero unde repellendus exercitationem asperiores ducimus placeat, maxime soluta nesciunt pariatur aliquam consequuntur sequi saepe sint praesentium laboriosam perferendis eius amet ad?
@@ -63,6 +96,9 @@
     </ul>
     <h3>Location</h3>
     <button>Send</button>
+
+    <h3>Hours of operation</h3>
+    
     
 </body>
 </html>
